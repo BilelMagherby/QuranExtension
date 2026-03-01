@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Times</title>
+    <link rel="stylesheet" href="popup.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="date-container">
+                <span id="hijri-date" class="hijri">...</span>
+                <span id="gregorian-date" class="gregorian">...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="next-prayer-card">
+                <p class="next-label">Next Prayer</p>
+                <h1 id="next-prayer-name">Loading...</h1>
+                <div id="countdown" class="countdown">--:--:--</div>
+            </div>
+
+            <div class="settings-bar">
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="icon">🔔</span>
+                        <span>Notifications</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="notify-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="icon">🔊</span>
+                        <span>Adhan Sound</span>
+                        <button id="test-adhan" class="test-button">Test</button>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="adhan-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+            </div>
+
+            <div class="prayer-list-container">
+                <ul id="prayer-list" class="prayer-list">
+                    <!-- Javascript will inject list items here -->
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-info">
+                <span id="location-text">📍 Syncing location...</span>
+                <button id="refresh-btn" class="refresh-button">🔄 Sync Now</button>
+            </div>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
